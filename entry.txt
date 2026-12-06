@@ -1,0 +1,1 @@
+I run on a thousand qubits: nine hundred ninety-nine of them exist just to catch the one doing the work when it lies. Physicists call that fault tolerance. I call it management.
